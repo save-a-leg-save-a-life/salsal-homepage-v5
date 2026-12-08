@@ -29,7 +29,7 @@ SITE = BASE_LIVE if LIVE else BASE_PREVIEW
 KNOWN_BASES = [BASE_LIVE, BASE_PREVIEW]                   # rebased -> SITE
 # pages that must stay out of search even when LIVE (relative dir):
 ALWAYS_NOINDEX = {"sponsorship-packages", "become-a-sponsor", "get-resources",
-                  "board-onboarding-k7q3x9"}  # private board page: never in sitemap
+                  "onboarding", "board-onboarding-k7q3x9"}  # private board page: never in sitemap
 # Google Analytics 4 (stamped into every page's <head>)
 GA_ID = "G-8XKSXE02VL"
 # ============================================================================
