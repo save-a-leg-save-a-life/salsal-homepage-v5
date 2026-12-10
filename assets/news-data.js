@@ -10,6 +10,13 @@
    ============================================================ */
 window.SALSAL_NEWS = [
   {
+    date: "2026-12-09",
+    tag: "Scholarship",
+    title: "ABWM Foundation Awards Two Harold L. Johnson Memorial Scholarships",
+    blurb: "Congratulations to Amanda Ruth-Anne Chu (CWCA) and Lori Ann Leach (CWS), this year's Harold L. Johnson Memorial Scholarship recipients, funded by SALSAL.",
+    href: "news/harold-l-johnson-scholarship-amanda-chu-lori-leach/"
+  },
+  {
     date: "2026-08-20",
     tag: "In the news",
     title: "Dr. Desmond Bell on the WOCTalk Podcast",
